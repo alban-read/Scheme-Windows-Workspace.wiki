@@ -130,4 +130,4 @@ It strikes me that a similarity between FORTH and Scheme is that neither have a 
 
 You can have lists and traverse their structure instead of naming every little thing.
 
-
+![circles](https://github.com/alban-read/Scheme-Windows-Workspace/blob/master/assets/Circles.PNG)
