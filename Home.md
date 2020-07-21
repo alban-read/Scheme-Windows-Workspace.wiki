@@ -126,5 +126,8 @@ I think using the two timers; makes life a lot less tedious when it comes to ani
 
 It is a very simple test; but it runs smoothly; and consistently; which it didn't do before.
 
+It strikes me that a similarity between FORTH and Scheme is that neither have a lot of named variables; relative I mean to C.
+
+You can have lists and traverse their structure instead of naming every little thing.
 
 
