@@ -1,7 +1,7 @@
 ## Welcome to the Scheme-Windows-Workspace 
 
 I have a windows workspace application that I have used for years; and at some point I changed it to use 
-Chez Scheme as its script engine. 
+Chez Scheme rather than JavaScript as its script engine. 
 
 I find Chez Scheme is great for binding to C libraries and for automation.
 
@@ -11,9 +11,9 @@ This project just concentrates on the interactive workspace itself.
 
 Towards the end of July; I took a couple of days off; spent the long weekend revitalising some of my old Scheme and C++ code.
 
-Trimming out a lot of not very interesting library code; reducing the workspace back to its essential features; tidying up a bit was fairly boring.
+Trimming out a lot of not very interesting library code; reducing the workspace back to its essential features; tidying up a bit was fairly boring. I did manage to simplify things considerably which is always good.
 
-I was pleased to figure out how to interrupt long running Scheme processes without crashing everything.
+I was pleased to figure out how to interrupt long running Scheme processes without crashing everything; and added a time field to the status bar; little things I meant to do but never got around too.
 
 I have got the escape key simulating control-c now.
 
@@ -25,7 +25,7 @@ Since the Scheme Workspace also has an image viewer I looked into doing some ani
 
 To speed it up I added triple buffering; a fast draw path; some timers to re-display the screen and an event to call the game loop.
 
-Now all you need to do is; supply the game loop and tell the workspace how often to call it and tell the image to re-display itself.
+Now all you need to do is; supply the game loop and tell the workspace how often to call it you also tell the image how often to re-display itself.
 
 Your loop just needs to swap buffers when it has finished updating and drawing.
 
@@ -124,6 +124,7 @@ To test this I animated some translucent circles; which are of course very simpl
 ```
 I think using the two timers; makes life a lot less tedious when it comes to animation.
 
+It is a very simple test; but it runs smoothly; and consistently; which it didn't do before.
 
 
 
