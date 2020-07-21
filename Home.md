@@ -9,9 +9,13 @@ This project just concentrates on the interactive workspace itself.
 
 ## Latest release
 
-Towards the end of July; I took a couple of days off; spent the long weekend relaxing with some Scheme and C++.
+Towards the end of July; I took a couple of days off; spent the long weekend revitalising some of my old Scheme and C++ code.
 
 Trimming out a lot of not very interesting library code; reducing the workspace back to its essential features; tidying up a bit was fairly boring.
+
+I was pleased to figure out how to interrupt long running Scheme processes without crashing everything.
+
+I have got the escape key simulating control-c now.
 
 Having done that I just added in some fun things.
 
@@ -118,6 +122,8 @@ To test this I animated some translucent circles; which are of course very simpl
 
 
 ```
+I think using the two timers; makes life a lot less tedious when it comes to animation.
+
 
 
 
